@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "carga_duckdb"
+version = "0.1.0"
+description = "Caixa de ferramentas analíticas para carga de dados com DuckDB"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "duckdb>=1.1.3",
+    "pandas>=2.2.2",
+    "openpyxl>=3.1.5",
+    "fastparquet"
+]
